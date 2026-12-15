@@ -63,7 +63,7 @@
 | --- | ----------- | ---- | ------ | ---------- | -------- |
 | id_vente | identifiant de vente | SERIAL | Obligatoire | primary Key | 
 | date_vente | Date de vente | DATE | - | Obligatoire | - |  
-| mode.paiement | Mode de paiement | ENUM | - | Obligatoire |  RG10 |
+| mode_paiement | Mode de paiement | ENUM | - | Obligatoire |  RG10 |
 
 ## reparation 
 
