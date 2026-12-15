@@ -4,11 +4,11 @@
 
 | NOM | DESCRIPTION | TYPE | TAILLE | CONTRAINTE | REMARQUE |
 | --- | ----------- | ---- | ------ | ---------- | -------- |
-| id_personne | Identifiant personne | SERIAL | - |  identifiant automatique| primary key |
+| id | Identifiant personne | SERIAL | - |  identifiant automatique| primary key |
 | nom | nom de la personne | Texte | 100 | Obligatoire | - |
 | prenom | prénom | Texte | 100 | Oligatoire | - |
 | telephonne | numéro de telephone | Numerique | 50 | - | Optionnel |
-| personne.email | adresse mail | Texte | 150 | - | Optionnel |
+| email | adresse mail | Texte | 150 | - | Optionnel |
 | adherent | est adhérent(e)?| BOOLEAN | - | Obligatoire | FAUX par DEFAUT |
 | date_inscription | date d'entrée | DATE | - | Obligatoire | Date du jour par DEFAUT|
 
@@ -23,15 +23,15 @@
 
 | NOM | DESCRIPTION | TYPE | TAILLE | CONTRAINTE | REMARQUE |
 | --- | ----------- | ---- | ------ | ---------- | -------- |
-| id_categorie | identifant categorie| SERIAL | - | identifiant automatique | primary Key |
+| id_categorie | identifiant categorie| SERIAL | - | identifiant automatique | primary Key |
 | libelle | nom de la categorie | texte | 50 | Obligatoire, unique | - |
 
 ## competence 
 
 | NOM | DESCRIPTION | TYPE | TAILLE | CONTRAINTE | REMARQUE |
 | --- | ----------- | ---- | ------ | ---------- | -------- |
-| id_competence | identifaint competence | SERIAL | - | identifiant automatique | primary key | - |
-| competence.libelle | nom de la compétence | texte | 50 | Obligaatoire | unique |
+| id_competence | identifiant competence | SERIAL | - | identifiant automatique | primary key | - |
+| libelle | nom de la compétence | texte | 50 | Obligaatoire | unique |
 
 ## depot 
 
@@ -72,8 +72,8 @@
 | id_reparation | identifiant réparation | SERIAL | - | Obligatoire |primary key | 
 | id_objet | Objet reparé | INTEGER | - | Obligatoire | foreign key -> objet RG8 | 
 | id_benevole | identifiant benevole | INTEGER | - | Obligatoire | Foreign key -> benevole RG8 |
-| date_reparation | datede repareation | DATE | - | Obligatoire | RG8 | 
-| duree_reparation | duree de la reparation | numerique | - | Obligatoire | RG8 | 
+| date_reparation | date de reparation | DATE | - | Obligatoire | RG8 | 
+| duree_reparation | duree de la reparation | numerique | - | Obligatoire | en heure, RG8 | 
 | resultat | Reussie / echouée | ENUM | - | obligatoire | RG8 | 
 
 ## benevole_competence
