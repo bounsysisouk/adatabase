@@ -12,22 +12,22 @@ chaque ambiguïté repérée dans l'entretien, ce que vous avez tranché, et pou
 
 PHASE 2 — LE SCHÉMA ENTITÉ-ASSOCIATION
 
-[ ] Entités, propriétés, identifiants soulignés, associations nommées par des verbes, cardinalités.
+[ X ] Entités, propriétés, identifiants soulignés, associations nommées par des verbes, cardinalités.
 
-[ ]Les phrases de lecture à voix haute
+[ X ]Les phrases de lecture à voix haute
 de chaque cardinalité, écrites sous le schéma.
 
-[ ]Aucune clé étrangère. Vous connaissez la règle.
+[ X ]Aucune clé étrangère. Vous connaissez la règle.
 
 PHASE 3 — LE SCHÉMA RELATIONNEL
 
-[ ] Le résultat de R1, R2 et R3, en notation
+[ X ] Le résultat de R1, R2 et R3, en notation
 Table(champ, #cleEtrangere).
 
-[ ] En face de chaque relation,
+[ X ] En face de chaque relation,
 la règle qui l'a produite. C'est votre justification de conception, et elle sera demandée.
 
-[ ] L'arbre de dépendances
+[ X ] L'arbre de dépendances
 de vos tables, dessiné.
 
 PHASE 4 — LA BASE, POUR DE VRAI
