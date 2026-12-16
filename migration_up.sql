@@ -1,11 +1,12 @@
+-- Active: 1797329312821@@127.0.0.1@5432@adatabase
 -- =====================================================
 -- Types énumérés
 -- =====================================================
-CREATE TYPE type_depot_enum         AS ENUM ('boutique', 'domicile');
-CREATE TYPE etat_objet_enum         AS ENUM ('bon_etat', 'a_reparer', 'hors_service');
-CREATE TYPE statut_objet_enum       AS ENUM ('arrive', 'en_reparation', 'en_rayon', 'vendu', 'recycle');
+CREATE TYPE type_depot_enum AS ENUM ('boutique', 'domicile');
+CREATE TYPE etat_objet_enum AS ENUM ('bon_etat', 'a_reparer', 'hors_service');
+CREATE TYPE statut_objet_enum AS ENUM ('arrive', 'en_reparation', 'en_rayon', 'vendu', 'recycle');
 CREATE TYPE resultat_reparation_enum AS ENUM ('reussie', 'echouee');
-CREATE TYPE mode_paiement_enum      AS ENUM ('especes', 'carte', 'cheque');
+CREATE TYPE mode_paiement_enum AS ENUM ('especes', 'carte', 'cheque');
 
 -- =====================================================
 -- Niveau 0
@@ -16,8 +17,8 @@ CREATE TABLE personne (
     prenom           VARCHAR(100) NOT NULL,
     telephone        VARCHAR(20),
     email            VARCHAR(150),
-    adherent         BOOLEAN      NOT NULL DEFAULT FALSE,
-    date_inscription DATE         NOT NULL DEFAULT CURRENT_DATE
+    adherent         BOOLEAN  NOT NULL DEFAULT FALSE,
+    date_inscription DATE  NOT NULL DEFAULT CURRENT_DATE
 );
 
 CREATE TABLE categorie (
