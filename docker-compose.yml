@@ -1,0 +1,21 @@
+# demarrer:  docker compose up -d
+# voir ce qui tourne : docker compose ps
+# arrêter sans rien perdre: docker compose stop
+# arrêter et supprimer le conteneur (les données restent): docker compose down
+#  ⚠️ tout supprimer, données comprises: docker compose down -v
+services:
+  db:
+    image: postgres:16
+    container_name: adatabase
+    restart: always
+    ports:
+      - "5432:5432"
+    environment:
+      POSTGRES_USER: ada
+      POSTGRES_PASSWORD: ada
+      POSTGRES_DB: adatabase
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+
+volumes:
+  pgdata:
